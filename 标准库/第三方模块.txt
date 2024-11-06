@@ -1,0 +1,7 @@
+在命令行界面下执行
+
+pip install selenium
+pip install -U selenium
+pip uninstall selenium
+pip show selenium
+pip list
