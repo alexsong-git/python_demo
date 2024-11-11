@@ -13,9 +13,9 @@
 
 # 初始化对象
 class 水杯(object):
-    def __init__(self, 颜色, size):  # self  实例引用
+    def __init__(self, color, size):  # self  实例引用
         """初始化工作"""
-        self.color = 颜色  # 给 水杯的具体的对象 绑定一个 color 属性，并赋予值为传递进来的 颜色
+        self.color = color  # 给 水杯的具体的对象 绑定一个 color 属性，并赋予值为传递进来的 颜色
         self.size = size
         print("初始化：", self.color, self.size)
 
